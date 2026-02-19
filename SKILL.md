@@ -4,7 +4,8 @@ description: Evaluate policies, decisions, or institutions by tracing reasoning 
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.1
+  version: 1.0.4279
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - absurdist
 - jeffersonian-first-principles
